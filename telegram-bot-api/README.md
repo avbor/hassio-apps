@@ -10,7 +10,7 @@ Thanks, guys!
 
 This app allows you to run your own [Telegram Bot API server](https://github.com/tdlib/telegram-bot-api) instead of using the official server `https://api.telegram.org`.
 
-![Scheme](./images/scheme.svg)
+![Scheme](https://raw.githubusercontent.com/avbor/hassio-apps/refs/heads/main/telegram-bot-api/images/scheme.svg)
 
 If you switch to a local Bot API server, your bot will be able to:
 
@@ -31,7 +31,7 @@ You can use projects like [telemt](https://github.com/telemt/telemt/) or [mtg](h
 
 The app is built using the [avbor/ha-telegram-bot-api](https://github.com/avbor/ha-telegram-bot-api) image which uses the [official source](https://github.com/tdlib/telegram-bot-api) and some additions from [Seed680](https://github.com/Seed680/telegram-bot-api) for proxy setup.
 
-[releases-shield]: https://img.shields.io/badge/version-v10.3-blue.svg
+[releases-shield]: https://img.shields.io/badge/version-v10.5-blue.svg
 [license-shield]: https://img.shields.io/github/license/avbor/hassio-apps.svg
 [amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
 [aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
