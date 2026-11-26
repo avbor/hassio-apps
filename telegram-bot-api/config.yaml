@@ -5,7 +5,7 @@ image: "ghcr.io/avbor/ha-telegram-bot-api/{arch}"
 arch:
   - amd64
   - aarch64
-version: "10.5"
+version: "10.5-1"
 slug: "telegram-bot-api"
 apparmor: true
 init: false

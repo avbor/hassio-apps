@@ -1,5 +1,9 @@
 # Changelog
 
+## 10.5-1
+
+- Fixed an issue where a previously configured proxy remained active after switching proxy type to `none`.
+
 ## 10.5
 
 Changelog for 10.5 API version is based on release notes at: <https://core.telegram.org/bots/api#november-22-2026>:
