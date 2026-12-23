@@ -1,5 +1,9 @@
 # Changelog
 
+## 10.5-2
+
+- Add run option `--files-dir=/media/telegram-bot-api`.
+
 ## 10.5-1
 
 - Fixed an issue where a previously configured proxy remained active after switching proxy type to `none`.
